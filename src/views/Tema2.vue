@@ -1296,27 +1296,27 @@
                 th Aspecto a evaluar
             tbody
               tr.bgr
-                td.text-center Única
+                td Única
                 td Una demanda asociada al sistema.
                 td Simplifica el balance entre oferta y demanda.
                 td Volumen requerido y cumplimiento de la demanda.
               tr
-                td.text-center Múltiple
+                td Múltiple
                 td Dos o más demandas atendidas por el mismo sistema.
                 td Incrementa la complejidad de la asignación del agua almacenada.
                 td Demanda total, distribución y competencia entre usos.
               tr.bgr
-                td.text-center Prioritaria
+                td Prioritaria
                 td Las demandas se atienden según un orden establecido.
                 td La asignación del agua puede generar diferentes niveles de servicio entre usos.
                 td Jerarquía de usos y déficit de cada demanda.
               tr
-                td.text-center Estacional
+                td Estacional
                 td La demanda varía según el periodo del año.
                 td Modifica temporalmente la relación entre oferta, almacenamiento y demanda.
                 td Variación mensual o estacional de la demanda.
               tr.bgr
-                td.text-center Compartida
+                td Compartida
                 td El almacenamiento es utilizado por varios usuarios.
                 td Requiere considerar conjuntamente las demandas y las reglas de distribución.
                 td Demanda conjunta, reglas de asignación y capacidad requerida.
