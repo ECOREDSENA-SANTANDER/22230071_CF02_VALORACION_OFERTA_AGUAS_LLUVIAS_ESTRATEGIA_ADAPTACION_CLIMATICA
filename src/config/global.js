@@ -267,7 +267,7 @@ export default {
       autores: [
         {
           nombre: 'Guillermo Vega Ortega',
-          cargo: 'Experto temática',
+          cargo: 'Experto temático',
           centro:
             'Centro para el Desarrollo Agroecológico – Regional Atlántico',
         },
@@ -297,8 +297,8 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: '',
-          cargo: 'Animadora y productora audiovisual',
+          nombre: 'ohann Sebastian Teran Carvajal',
+          cargo: 'Animador y productor audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
@@ -307,12 +307,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '',
-          cargo: 'Validadora y vinculadora de recursos educativos digitales',
+          nombre: 'Erika Daniela Manrique Rueda',
+          cargo: 'Validadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: '',
+          nombre: 'Sandra Liliana Cristancho Cruz',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },

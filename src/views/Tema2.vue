@@ -59,7 +59,7 @@
         p.mb-4 La capacidad de almacenamiento (S#[sub max]) es el volumen máximo que puede contener el tanque o depósito. Se expresa normalmente en litros (L) o metros cúbicos (m#[sup 3]).
         p.mb-0 En un modelo de balance temporal, el almacenamiento del periodo t puede representarse mediante:
     
-    .row.justify-content-center.align-items-center.mb-5
+    .row.justify-content-center.align-items-center.mb-4
       .col-lg-10
         .bg6.p-4
           .row.justify-content-center.align-items-center.mb-0
@@ -79,6 +79,10 @@
               p.mb-0 Y#[sub t]: volumen utilizado o suministrado.
               p.mb-0 O#[sub t]: pérdidas o salidas del sistema.
               p.mb-0 S#[sub max]: capacidad máxima del tanque.
+    
+    .row.justify-content-center.align-items-center.mb-4
+      .col-lg-10
+        p.mb-0 Además:
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-10
@@ -181,7 +185,7 @@
                     .col-lg-8.col-md-8
                       .formula2
                         p.mb-0 Y#[sub t] < D#[sub t]
-                  p.mb-0 donde D_t corresponde a la demanda del periodo t.
+                  p.mb-0 donde D#[sub t] corresponde a la demanda del periodo t.
           .row.justify-content-center.align-items-center(titulo="Fiabilidad")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
@@ -211,12 +215,12 @@
                                 mi f
                               mi N
                 .col-lg-6.bi
-                  img.img-a.img-t(src='@/assets/curso/tema2/12.png').mb-4
                   p.mb-0 donde:
                   p.mb-0 N#[sub s]: número de periodos satisfactorios.
-                  p.mb-0 Nf: número de periodos de falla.
+                  p.mb-0 N#[sub f]: número de periodos de falla.
                   p.mb-4 N: número total de periodos evaluados.
-                  p.mb-0 Interpretación: 0 ≤ R ≤ 1. Cuanto más cercano a 1 sea el valor, el sistema falla menos veces y presenta mayor fiabilidad.
+                  p.mb-4 Interpretación: 0 ≤ R ≤ 1. Cuanto más cercano a 1 sea el valor, el sistema falla menos veces y presenta mayor fiabilidad.
+                  img.img-a.img-t(src='@/assets/curso/tema2/12.png').mb-0
           .row.justify-content-center.align-items-center(titulo="Resiliencia")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
@@ -259,34 +263,32 @@
                   p.mb-0 N#[sub FS]: número de transiciones de un estado de falla a un estado satisfactorio.
                   p.mb-0 N#[sub F]: número de periodos en estado de falla desde los cuales se evalúa la recuperación.
                 .col-lg-6.bi
-                  img.img-a.img-t(src='@/assets/curso/tema2/13.png').mb-4
+                  img.img-a.img-t.mb-4(src='@/assets/curso/tema2/13.png')
                   p.mb-4 También puede relacionarse con la duración media de las fallas:
                   p.mb-4 #[b Ecuación 8]
-                  .row.justify-content.align-items-center.mb-2
+                  .row.justify-content-center.align-items-center.mb-2
                     .col-lg-7.col-md-8
                       .formula2
-                        math.recta(display="block")
+                        math.recta.mate-sans(display="block")
                           mrow
-                            mi(mathvariant="italic") Res
+                            mi Res
                             mo =
                             mfrac
                               mn 1
                               msub
-                                mover(accent="true")
+                                mrow.barra
                                   mi D
-                                  mo ¯
                                 mi f
                   p.mb-0 donde:
                   p.mb-0 Res: resiliencia.
-                  p.mb-0
-                    math.recta
+                  p.mb-4
+                    math.recta.mate-sans
                       msub
-                        mover(accent="true")
+                        mrow.barra
                           mi D
-                          mo ¯
                         mi f
-                    | : duración media de los eventos de falla.
-                  p.mb-0 Interpretación: una mayor resiliencia representa recuperaciones más rápidas. Cuando se utiliza la duración media de las fallas, fallas de menor duración indican mayor capacidad de recuperación.
+                    |  : duración media de los eventos de falla.
+                  p.mb-0 #[b Interpretación:] una mayor resiliencia representa recuperaciones más rápidas. Cuando se utiliza la duración media de las fallas, fallas de menor duración indican mayor capacidad de recuperación.
           .row.justify-content-center.align-items-center(titulo="Vulnerabilidad")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
@@ -353,7 +355,6 @@
                               mi t
                             mo(stretchy="false") )
                 .col-lg-6.bi
-                  img.img-a.img-t(src='@/assets/curso/tema2/14.png').mb-4
                   p.mb-0 donde:
                   p.mb-0 D#[sub f.j]: déficit acumulado durante el evento de falla j.
                   p.mb-4 k: número de periodos consecutivos durante los cuales ocurre el evento de falla.
@@ -380,12 +381,13 @@
                               mi D
                               mrow
                                 mi f
-                                mo .
+                                mo ,
                                 mi j
                   p.mb-0 donde:
                   p.mb-0 V: vulnerabilidad.
                   p.mb-4 M: número de eventos de falla.
-                  p.mb-0 #[b Interpretación:] cuanto menor sea la vulnerabilidad, menor será la gravedad o magnitud del déficit asociado a las fallas.
+                  p.mb-4 #[b Interpretación:] cuanto menor sea la vulnerabilidad, menor será la gravedad o magnitud del déficit asociado a las fallas.
+                  img.img-a.img-t(src='@/assets/curso/tema2/14.png').mb-0
           .row.justify-content-center.align-items-center(titulo="Idea clave")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-4
@@ -529,60 +531,50 @@
                     msub
                       mi N
                       mi F
-        p.mb-0 donde:
-        p.mb-4.mb-lg-0 N#[sub FS]: número de transiciones de falla → satisfactorio.
       .col-lg-6.mb-lg-0.mb-4
         .bg1.p-4
+          p.mb-0 donde:
+          p.mb-0 N#[sub FS]: número de transiciones de falla → satisfactorio.
           p.mb-4 N#[sub F]: número de periodos en estado de falla desde los cuales se evalúa la recuperación.
           p.mb-4 Otra forma ampliamente utilizada relaciona la resiliencia con la duración media de las fallas:
           .row.justify-content.align-items-center.mb-2
             .col-lg-7.col-md-8
               .formula1
-                math.recta(display="block")
+                math.recta.mate-sans(display="block")
                   mrow
-                    mi(mathvariant="italic") Res
+                    mi Res
                     mo =
                     mfrac
                       mn 1
                       msub
-                        mover(accent="true")
+                        mrow.barra
                           mi D
-                          mo ¯
                         mi f
           p.mb-0 #[b Ejemplo]
           p.mb-4 Supóngase que durante una simulación se presentan cuatro eventos de falla:
-          .row.justify-content-center.align-items-center.mb-0
-            .col-lg-12
-              .tabla-a.tabla-peq.tabla1
-                table
-                  thead
-                    tr
-                      th Evento
-                      th Duración de la falla
-                  tbody
-                    tr.bgw
-                      td 1
-                      td 2 meses
-                    tr.bgw
-                      td 2
-                      td 1 mes
-                    tr.bgw
-                      td 3
-                      td 3 meses
-                    tr.bgw
-                      td 4
-                      td 2 meses
+          ul.lista-ul.mb-0
+            li.d-flex.mb-0
+              i.fas.fa-check
+              p.mb-0 Evento 1 → Duración de la falla 2 meses
+            li.d-flex.mb-0
+              i.fas.fa-check
+              p.mb-0 Evento 2 → Duración de la falla 1 mes
+            li.d-flex.mb-0
+              i.fas.fa-check
+              p.mb-0 Evento 3 → Duración de la falla 3 meses
+            li.d-flex.mb-1
+              i.fas.fa-check
+              p.mb-0 Evento 4 → Duración de la falla 2 meses
       .col-lg-3
         p.mb-4 La duración media es:
         .row.justify-content.align-items-center.mb-2
-          .col-lg-10.col-md-8
+          .col-lg-12.col-md-8
             .formula1
-              math.recta(display="block")
+              math.recta.mate-sans(display="block")
                 mrow
                   msub
-                    mover(accent="true")
+                    mrow.barra
                       mi D
-                      mo ¯
                     mi f
                   mo =
                   mfrac
@@ -600,7 +592,7 @@
                   mtext &nbsp;meses
         p.mb-4 Por tanto:
         .row.justify-content.align-items-center.mb-2
-          .col-lg-10.col-md-8
+          .col-lg-12.col-md-8
             .formula1
               math.recta(display="block")
                 mrow
@@ -610,7 +602,7 @@
                     mn 1
                     mn 2
                   mo =
-                  mn 0.50
+                  mn 0,50
         p.mb-0 El valor debe interpretarse de acuerdo con la formulación y unidad utilizadas; lo importante para el aprendiz es comprender que las fallas de menor duración representan una mayor capacidad de recuperación.
 
     .sub.mb-5(data-aos="fade-right")
@@ -685,7 +677,7 @@
                     mi Y
                     mi t
                   mo(stretchy="false") )
-        p.mb-0 donde k corresponde al número de periodos consecutivos durante los cuales ocurre el evento de falla.
+        p.mb-4 donde k corresponde al número de periodos consecutivos durante los cuales ocurre el evento de falla.
         p.mb-0 Una medida de vulnerabilidad puede entonces expresarse como el déficit promedio de los eventos de falla:
         .row.justify-content.align-items-center.mb-0
           .col-lg-7.col-md-8
@@ -708,35 +700,27 @@
                     mi D
                     mrow
                       mi f
-                      mo .
+                      mo ,
                       mi j
         p.mb-0 donde:
         p.mb-0 V: vulnerabilidad.
         p.mb-0 M: número de eventos de falla.
-        p.mb-3 D#[sub f.j]: déficit acumulado durante el evento de falla j.
-        p.mb-4.mb-lg-0 También existen formulaciones que emplean la magnitud máxima del déficit como indicador de vulnerabilidad. La elección depende del criterio de evaluación adoptado para el sistema.
+        p.mb-4.mb-lg-0 D#[sub f.j]: déficit acumulado durante el evento de falla j.
       .col-lg-5
         .bg1.p-4
+          p.mb-4.mb-lg-0 También existen formulaciones que emplean la magnitud máxima del déficit como indicador de vulnerabilidad. La elección depende del criterio de evaluación adoptado para el sistema.
           p.mb-0 #[b Ejemplo]
           p.mb-2 Supóngase que se presentan tres eventos de falla:
-          .row.justify-content-center.align-items-center.mb-4
-            .col-lg-12
-              .tabla-a.tabla-peq.tabla1
-                table
-                  thead
-                    tr
-                      th Evento
-                      th déficit acumulado
-                  tbody
-                    tr.bgw
-                      td 1
-                      td 2 m#[sup 3]
-                    tr.bgw
-                      td 2
-                      td 5 m#[sup 3]
-                    tr.bgw
-                      td 3
-                      td 3 m#[sup 3]
+          ul.lista-ul.mb-4
+            li.d-flex.mb-0
+              i.fas.fa-check
+              p.mb-0 Evento 1 → Déficit acumulado 2 m#[sup 3]
+            li.d-flex.mb-0
+              i.fas.fa-check
+              p.mb-0 Evento 2 → Déficit acumulado 5 m#[sup 3]
+            li.d-flex.mb-0
+              i.fas.fa-check
+              p.mb-0 Evento 3 → Déficit acumulado 3 m#[sup 3]
           p.mb-0 Entonces:
           .row.justify-content.align-items-center.mb-0
             .col-lg-10.col-md-8
@@ -762,7 +746,6 @@
                     mo =
                     mn 3,33
                     mtext &nbsp;
-                    mi m
                     msup
                       mi m
                       mn 3
@@ -829,26 +812,24 @@
                 p.mb-0 o
               .col-lg-5.col-md-8
                 .formula3
-                  math.recta(display="block")
+                  math.recta.mate-sans(display="block")
                     mrow
-                      mi(mathvariant="italic") Res
+                      mi Res
                       mo =
                       mfrac
                         mn 1
                         msub
-                          mover(accent="true")
+                          mrow.barra
                             mi D
-                            mo ¯
                           mi f
-            p.mb-0
-              math.recta
+            p.mb-4
+              math.recta.mate-sans
                 msub
-                  mover(accent="true")
+                  mrow.barra
                     mi D
-                    mo ¯
                   mi f
               |  corresponde a la duración media de los eventos de falla.
-            p.mb-4 Interpretación: mayor es mejor. Valores altos indican recuperaciones más rápidas y fallas de menor duración.
+            p.mb-4 #[b Interpretación:] mayor es mejor. Valores altos indican recuperaciones más rápidas y fallas de menor duración.
             .br.mb-4
             p.mb-0 #[b 4. Vulnerabilidad]
             p.mb-0 #[b Pregunta:] ¿qué tan grave es la falla?
@@ -874,13 +855,13 @@
                         mi D
                         mrow
                           mi f
-                          mo .
+                          mo ,
                           mi j
               .col-lg-3
                 p.mb-0 o mediante la máxima magnitud:
               .col-lg-4.col-md-8
                 .formula3
-                  p.mb-0 V#[sub max] = max (D#[sub f.j])
+                  p.mb-0 V#[sub max] = max (D#[sub f,j])
             p.mb-0 #[b Interpretación:] menor es mejor. Valores bajos indican impactos menos severos cuando el sistema falla.
           div(x="69%" y="5.5%" tooltip="Relación entre los cuatro conceptos" numero="")
             h4.mb-4 Relación entre los cuatro conceptos
@@ -895,12 +876,14 @@
                   p.mb-0 S#[sub t] = min [S#[sub max'] S#[sub t-1] + Q#[sub t] - Y#[sub t] - O#[sub t]]
             .br.mb-4
             p.mb-0 #[b 3. Estado del sistema]
-            p.mb-0 El resultado permite establecer si el sistema se encuentra en:
+            p.mb-4 El resultado permite establecer si el sistema se encuentra en:
             .row.justify-content.align-items-center.mb-3
               .col-lg-5.col-md-6
+                p.mb-3 #[b Estado satisfactorio:]
                 .formula3
                   p.mb-0 Y#[sub t] ≥ D#[sub t]
               .col-lg-5.col-md-6
+                p.mb-3 #[b Estado de falla:]
                 .formula3
                   p.mb-0 Y#[sub t]< D#[sub t]
             .br.mb-4
@@ -918,7 +901,7 @@
             p.mb-0 #[b Datos del sistema]
             p.mb-0 Capacidad del tanque (S#[sub max']): #[b 10 m#[sup 3].]
             p.mb-0 Periodo de simulación: #[b 120 meses.]
-            p.mb-0 Periodos con falla (Nf ): #[b 12.]
+            p.mb-0 Periodos con falla (N #[sub f] ): #[b 12.]
             p.mb-0 Número de eventos de falla (M): #[b 4.]
             p.mb-0 Duraciones de los eventos: #[b 2, 1, 3 y 2 meses.]
             p.mb-4 Déficits acumulados por evento: #[b 2, 5, 3 y 4 m#[sup 3].]
@@ -949,12 +932,11 @@
             .row.justify-content.align-items-center.mb-0
               .col-lg-6.col-md-6
                 .formula3
-                  math.recta(display="block")
+                  math.recta.mate-sans(display="block")
                     mrow
                       msub
-                        mover(accent="true")
+                        mrow.barra
                           mi D
-                          mo ¯
                         mi f
                       mo =
                       mfrac
@@ -980,7 +962,7 @@
                         mn 1
                         mn 2
                       mo =
-                      mn 0.50
+                      mn 0,50
             p.mb-0 #[b Resiliencia = 0,50.]
             p.mb-4 Con esta formulación, la duración media de las fallas es de 2 meses y la resiliencia obtenida es de 0,50.
             .br.mb-4
@@ -1091,31 +1073,31 @@
                 th Criterio de selección
             tbody
               tr.bgr
-                td.text-center Superficial
+                td Superficial
                 td Tanque ubicado sobre el nivel del terreno.
                 td Facilita la inspección, limpieza y mantenimiento.
                 td Espacio disponible, exposición ambiental y estabilidad del tanque.
                 td Cuando existe área disponible y se requiere fácil acceso.
               tr
-                td.text-center Enterrada
+                td Enterrada
                 td Tanque instalado bajo el nivel del terreno.
                 td Permite aprovechar el espacio superficial.
                 td Acceso para mantenimiento, condiciones del suelo, nivel freático y cargas sobre el tanque.
                 td Cuando el espacio superficial es limitado y las condiciones constructivas lo permiten.
               tr.bgr
-                td.text-center Individual
+                td Individual
                 td Sistema destinado a una vivienda, establecimiento o usuario.
                 td Operación y gestión relativamente sencillas.
                 td Variabilidad de la demanda, volumen requerido y disponibilidad de captación.
                 td Cuando la demanda y el área de captación están asociadas a un único usuario.
               tr
-                td.text-center Compartida
+                td Compartida
                 td Sistema que atiende a varios usuarios o unidades.
                 td Permite distribuir el agua almacenada y aprovechar economías de escala.
                 td Coordinación entre usuarios, distribución, demanda conjunta y reglas de operación.
                 td Cuando existe demanda conjunta y capacidad para gestionar el recurso compartido.
               tr.bgr
-                td.text-center Modular
+                td Modular
                 td Sistema conformado por unidades que pueden adicionarse o combinarse.
                 td Permite ampliar progresivamente la capacidad.
                 td Interconexión, operación, mantenimiento y compatibilidad entre módulos.

@@ -45,31 +45,31 @@
                 th Lectura
             tbody
               tr.bgr
-                td.text-center ≥ 2,00
+                td ≥ 2,00
                 td Extremadamente húmeda
                 td Precipitación excepcionalmente por encima de lo normal
               tr
-                td.text-center 1,50 a 1,99
+                td 1,50 a 1,99
                 td Muy húmeda
                 td Precipitación muy por encima de lo normal
               tr.bgr
-                td.text-center 1,00 a 1,49
+                td 1,00 a 1,49
                 td Moderadamente húmeda
                 td Precipitación moderadamente por encima de lo normal
               tr
-                td.text-center −0,99 a 0,99
+                td −0,99 a 0,99
                 td Cercana a normal
                 td Precipitación cercana al comportamiento histórico
               tr.bgr
-                td.text-center −1,00 a −1,49
+                td −1,00 a −1,49
                 td Moderadamente seca
                 td Precipitación moderadamente por debajo de lo normal
               tr
-                td.text-center −1,50 a −1,99
+                td −1,50 a −1,99
                 td Severamente seca
                 td Precipitación muy por debajo de lo normal
               tr.bgr
-                td.text-center ≤ −2,00
+                td ≤ −2,00
                 td Extremadamente seca
                 td Precipitación excepcionalmente por debajo de lo normal
     
@@ -137,42 +137,42 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-12
         AcordionA.activ(tipo="a" clase-tarjeta="tarjeta tarjeta--azull").mb-0
-          .row.justify-content-center.align-items-center(titulo="Condiciones recientes")
+          .row.justify-content-center.align-items-center(titulo="IPE-1. Condiciones recientes")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
                 .col-lg-6.mb-lg-0.mb-4
                   p.mb-0 Representa la precipitación acumulada durante un mes y permite identificar principalmente condiciones recientes. Un valor negativo indica que la precipitación se encuentra por debajo de lo esperado para ese periodo, pero no necesariamente representa una condición seca persistente o de larga duración (WMO, 2012).
                 .col-lg-6.col-md-8.col-10
                   img(src='@/assets/curso/tema1/11.png')
-          .row.justify-content-center.align-items-center(titulo="Condiciones estacionales")
+          .row.justify-content-center.align-items-center(titulo="IPE-3. Condiciones estacionales")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
                 .col-lg-6.mb-lg-0.mb-4
                   p.mb-0 Acumula la precipitación de tres meses y permite una lectura más integrada de las condiciones estacionales. Al considerar varios meses consecutivos, se reduce la influencia de una anomalía aislada y se permite identificar si un déficit o exceso de precipitación comienza a persistir a lo largo de una temporada. Esta característica hace que las escalas de varios meses resulten útiles para analizar la evolución temporal de las condiciones de humedad y sequedad (WMO, 2012).
                 .col-lg-6.col-md-8.col-10
                   img(src='@/assets/curso/tema1/12.png')
-          .row.justify-content-center.align-items-center(titulo="Tendencias de corto a mediano plazo")
+          .row.justify-content-center.align-items-center(titulo="IPE-6. Tendencias de corto a mediano plazo")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
                 .col-lg-6.mb-lg-0.mb-4
                   p.mb-0 Representa una acumulación de seis meses y permite analizar tendencias de corto a mediano plazo. A esta escala, la señal de precipitación acumulada comienza a integrar condiciones que pueden tener una mayor incidencia en las variables hidrológicas. La OMM señala que las escalas de varios meses pueden relacionarse con impactos en distintos componentes del ciclo hidrológico y, por ello, son complementarias de las escalas de corto plazo (WMO, 2012).
                 .col-lg-6.col-md-8.col-10
                   img(src='@/assets/curso/tema1/13.png')
-          .row.justify-content-center.align-items-center(titulo="Persistencia interestacional")
+          .row.justify-content-center.align-items-center(titulo="IPE-9. Persistencia interestacional")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
                 .col-lg-6.mb-lg-0.mb-4
                   p.mb-0 Permite analizar una condición acumulada durante nueve meses y reconocer si los déficits o excesos se mantienen a lo largo de varias estaciones consecutivas. Debe entenderse como una escala de análisis y no como una categoría independiente de sequía; su significado depende del comportamiento de la serie histórica y del contexto hidroclimático del área estudiada.
                 .col-lg-6.col-md-8.col-10
                   img(src='@/assets/curso/tema1/14.png')
-          .row.justify-content-center.align-items-center(titulo="Condiciones acumuladas de largo plazo")
+          .row.justify-content-center.align-items-center(titulo="IPE-12. Condiciones acumuladas de largo plazo")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
                 .col-lg-6.mb-lg-0.mb-4
                   p.mb-0 Acumula la precipitación de 12 meses y permite caracterizar las condiciones acumuladas a largo plazo. Esta escala tiene especial interés para analizar la persistencia de déficits de precipitación que pueden trascender el comportamiento de una estación específica. La OMM relaciona las escalas más largas del IPE con respuestas hidrológicas de mayor integración temporal, como las condiciones de caudal, el almacenamiento de agua y las aguas subterráneas (WMO, 2012).
                 .col-lg-6.col-md-8.col-10
                   img(src='@/assets/curso/tema1/15.png')
-          .row.justify-content-center.align-items-center(titulo="Persistencia prolongada")
+          .row.justify-content-center.align-items-center(titulo="IPE-24. Persistencia prolongada")
             .col-lg-11
               .row.justify-content-center.align-items-center.mb-0
                 .col-lg-6.mb-lg-0.mb-4
@@ -256,7 +256,7 @@
       .col-lg-8
         p.mb-3 #[b Ecuación 1.] Ajuste de la distribución de probabilidad
         .row.justify-content-center.align-items-center.mb-4
-          .col-lg-4.col-md-8
+          .col-lg-6.col-md-8
             math.formula(display="block")
               mrow
                 mi P
@@ -269,13 +269,15 @@
                   mn 0
                   mi x
                 mi f
+                mspace(width="0.17em")
                 mo(stretchy="false") (
                 mi u
                 mo(stretchy="false") )
-                mi(mathvariant="normal") d
+                mspace(width="0.17em")
+                mi d
                 mi u
         .bg5.p-4
-          p.mb-4.mx-lg-2 donde P(x)representa la probabilidad acumulada asociada a un determinado valor de precipitación. 
+          p.mb-4.mx-lg-2 donde P(x) representa la probabilidad acumulada asociada a un determinado valor de precipitación. 
           p.mb-4.mx-lg-2 Cuando existen registros con precipitación igual a cero, debe considerarse su probabilidad específica antes de obtener la probabilidad acumulada final. Esta consideración es importante porque la distribución gamma se ajusta a valores positivos de precipitación (Copernicus European Drought Observatory, 2025). 
           p.mb-0.mx-lg-2 La probabilidad acumulada obtenida se transforma posteriormente mediante una distribución normal estándar, con media igual a cero y desviación estándar igual a uno. El resultado de esta transformación corresponde al valor del IPE (WMO, 2012). 
       .col-lg-4.d-none.d-lg-block
@@ -290,14 +292,16 @@
             img.img-t(src='@/assets/curso/tema1/25.svg')
           .col-lg-6(data-aos="fade-left")
             .bg3.mb-0.p-4
-              p.mb-0.mx-lg-4.mt-lg-2.mb-lg-1 #[b Ecuación 2.] Cálculo del IPE
+              p.mb-0.mx-lg-4.mt-lg-2.mb-lg-2 #[b Ecuación 2.] Cálculo del IPE
             .bg4.mb-0.p-4
               .row.justify-content-center.align-items-center.mb-1
                 .col-lg-7.col-md-8
                   .formula1 
-                    p.mb-0 IPE=Φ⁻¹ [F(x)]
+                    p.mb-0 IPE = Φ#[sup -1] [F(x)]
               p.mb-4 donde:
-              p.mb-0 #[b IPE:] Índice de Precipitación Estandarizado. F(x): probabilidad acumulada de precipitación. Φ⁻¹: función inversa de la distribución normal estándar. 
+              p.mb-0 #[b IPE:] Índice de Precipitación Estandarizado. 
+              p.mb-1 #[b F(x):] probabilidad acumulada de precipitación. 
+              p.mb-2 #[b Φ#[sup -1]:] función inversa de la distribución normal estándar. 
 
     .cajon.color-acento-botones.p-4.mb-5
       p.mb-0 #[b El IPE no corresponde simplemente a la precipitación observada menos el promedio histórico.] El índice transforma la precipitación acumulada mediante una distribución de probabilidad y la convierte en una escala estandarizada, con media igual a cero y desviación estándar igual a uno, lo que permite comparar diferentes lugares y escalas temporales.

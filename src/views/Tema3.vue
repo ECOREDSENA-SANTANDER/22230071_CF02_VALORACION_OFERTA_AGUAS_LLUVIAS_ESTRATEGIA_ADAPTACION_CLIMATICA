@@ -88,10 +88,10 @@
         .col
           .row.justify-content-between.align-items-center
             .col.mb-3.mb-sm-0.mx-lg-4
-              h4.mb-3 Descargar infografía: Curvas SRY
+              h4.mb-3 Curvas SRY
               p.mb-0 Para ampliar la información consulte la siguiente infografía descargable en formato PDF. 
             .col-sm-auto.pe-lg-4
-              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo1_Curvas_SRY.pdf')" target="_blank")
+              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_01_Curvas_SRY.pdf')" target="_blank")
                 span Descargar 
                 i.fas.fa-file-download
 
@@ -99,9 +99,7 @@
       img(:src="require_src('@/assets/curso/tema1/sub.svg')")
       h3.mb-0 Criterios para obtención de las curvas SRY
 
-    p.mb-4 Para construir e interpretar una curva SRY es necesario definir previamente las condiciones y variables que intervienen en el análisis. Estos criterios permiten establecer la información de entrada, el nivel de demanda esperado, las capacidades que se evaluarán y la condición utilizada para determinar si el sistema cumple o falla.
-
-    p.mb-5 Para ello, deben considerarse los siguientes aspectos:
+    p.mb-5 Para construir e interpretar una curva SRY es necesario definir previamente las condiciones y variables que intervienen en el análisis. Estos criterios permiten establecer la información de entrada, el nivel de demanda esperado, las capacidades que se evaluarán y la condición utilizada para determinar si el sistema cumple o falla.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-lg-5.d-none.d-lg-block
@@ -289,10 +287,10 @@
         .col
           .row.justify-content-between.align-items-center
             .col.mb-3.mb-sm-0.mx-lg-4
-              h4.mb-3 Descargar infografía: Interpretación de una curva SRY
+              h4.mb-3 Interpretación de una curva SRY
               p.mb-0 Para ampliar la información consulte la siguiente infografía descargable en formato PDF. 
             .col-sm-auto.pe-lg-4
-              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo2_interpretacion_de_una_curva_SRY.pdf')" target="_blank")
+              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_02_interpretacion_de_una_curva_SRY.pdf')" target="_blank")
                 span Descargar 
                 i.fas.fa-file-download
 
@@ -355,14 +353,14 @@
         .col
           .row.justify-content-between.align-items-center
             .col.mb-3.mb-sm-0.mx-lg-4
-              h4.mb-3 Descargar infografía: Evaluación integral del desempeño del sistema
+              h4.mb-3 Evaluación integral del desempeño del sistema
               p.mb-0 Para ampliar la información consulte la siguiente infografía descargable en formato PDF.  
             .col-sm-auto.pe-lg-4
-              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo3_evaluacion_integral_del_desempeno_del_sistema.pdf')" target="_blank")
+              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_03_Evaluacion_integral_del_desempeno_del_sistema.pdf')" target="_blank")
                 span Descargar 
                 i.fas.fa-file-download
     
-    p.mb-4 Para apoyar la aplicación de los conceptos desarrollados en este componente, se dispone de la Herramienta de cálculo para almacenamiento y curvas SRY. Este recurso permite explorar el comportamiento del sistema y consultar resultados asociados al balance de almacenamiento y a la relación entre almacenamiento, rendimiento y fiabilidad.
+    p.mb-4 Para apoyar la aplicación de los conceptos desarrollados en este componente, se dispone de la herramienta de cálculo para almacenamiento y curvas SRY. Este recurso permite explorar el comportamiento del sistema y consultar resultados asociados al balance de almacenamiento y a la relación entre almacenamiento, rendimiento y fiabilidad.
 
     .tarjeta.color-primario.des.p-4.mb-0(data-aos="fade-right")
       .row.justify-content-around.align-items-center
@@ -374,7 +372,7 @@
               h4.mb-3 Descargar herramienta de cálculo
               p.mb-0 Para ampliar la información consulte la siguiente documento.  
             .col-sm-auto.pe-lg-4
-              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_01_Herramienta_de_calculo_para_almacenamiento_y_curvas_SRY.xlsx')" target="_blank")
+              a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_04_Herramienta_de_calculo_para_almacenamiento_y_curvas_SRY.xlsx')" target="_blank")
                 span Descargar 
                 i.fas.fa-file-download
 

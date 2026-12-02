@@ -183,33 +183,30 @@ figcaption
 .bg9
   background-color: #F9F7F0
 
-.fa-drop.gt3
-  content: url('../assets/curso/tema2/gt3.svg')
-  position: relative
-  width: 1em  
-  height: 1em 
-  top: 0px !important
-
-.fa-che.gt4
-  content: url('../assets/curso/tema2/gt4.svg')
-  position: relative !important
-  width: 1em !important
-  height: 1em !important
-  top: 0px !important
-
-.fa-check
-  content: url('../assets/curso/tema1/gt.svg')
-  position: relative !important
-  width: 1em !important
-  height: 1em !important
-  top: 0px !important
-
-.fa-che.gt2
-  content: url('../assets/curso/tema2/gt2.svg')
-  position: relative
-  width: 1em  
-  height: 1em 
-  top: 0px !important
+.lista-ul
+  list-style: none
+  padding: 0
+  li
+    align-items: flex-start
+    gap: 0em
+  .fa-che.gt2,
+  .fa-check,
+  .fa-che.gt4,
+  .fa-drop.gt3
+    content: url('../assets/curso/tema2/gt3.svg')
+    flex: 0 0 1.2em
+    width: 1.2em
+    height: 1.2em
+    margin-top: -0.2em
+  .fa-che.gt4
+    content: url('../assets/curso/tema2/gt4.svg')
+  .fa-check
+    content: url('../assets/curso/tema1/gt.svg')
+  .fa-che.gt2
+    content: url('../assets/curso/tema2/gt2.svg')
+  p
+    flex: 1
+    min-width: 0
 
 .tit
   background-color: #AFD4F1
@@ -345,15 +342,38 @@ figcaption
 .recta mi
   text-transform: none
   font-style: normal
+.recta mi
+  text-transform: none
+  font-style: normal
+.mate-sans
+  font-family: inherit
+.barra
+  padding: 0.45em 0.2em 0 0
+  background: linear-gradient(currentColor, currentColor) no-repeat
+  background-size: calc(50% + 0.2em) 0.07em
+  background-position: 100% 0.2em
+p .barra
+  padding-top: 0.3em
+  background-position: 100% 0.1em
 
-.img-infografica-b__modal 
+.img-infografica-b--open
+  display: grid
+  .img-infografica-b__img,
+  .img-infografica-b__modal
+    grid-area: 1 / 1
+  .img-infografica-b__img
+    position: relative
+.img-infografica-b__modal
   background-color: #BBB0F6
   border-radius: 20px
   animation: entrada-modal 0.2s ease-in-out forwards
-  min-height: 357px !important
+  min-height: 0 !important
+  height: auto !important
+  align-self: start
+  z-index: 3
   &
-    p, h4, * 
-      color: $color-sistema-texto!important
+    p, h4, *
+      color: $color-sistema-texto !important
 
 .br
   border-bottom: 3px solid white
@@ -429,11 +449,8 @@ figcaption
     border: none
   th
     padding: 16px 15px
-    text-align: center
   td 
     padding: 15px 15px
-  tbody td:first-child
-    font-weight: bold
   tbody
     td
       border-left: 2.9px solid #AFAFAF
