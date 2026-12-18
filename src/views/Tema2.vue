@@ -70,7 +70,7 @@
               .row.justify-content-center.align-items-center.mb-0
                 .col-lg-12.col-md-8
                   .formula1
-                    p.mb-0 S#[sub t] = min[S#[sub max'] S#[sub t-1] + Q#[sub t] - Y#[sub t] - O#[sub t]]
+                    p.mb-0 S#[sub t] = min[S#[sub max,] S#[sub t-1] + Q#[sub t] - Y#[sub t] - O#[sub t]]
             .col-lg-5.text-white
               p.mb-0 donde:
               p.mb-0 S#[sub t]: volumen almacenado al final del periodo t.
@@ -356,7 +356,7 @@
                             mo(stretchy="false") )
                 .col-lg-6.bi
                   p.mb-0 donde:
-                  p.mb-0 D#[sub f.j]: déficit acumulado durante el evento de falla j.
+                  p.mb-0 D#[sub f,j]: déficit acumulado durante el evento de falla j.
                   p.mb-4 k: número de periodos consecutivos durante los cuales ocurre el evento de falla.
                   p.mb-4 Una medida de vulnerabilidad puede calcularse mediante:
                   p.mb-4 #[b Ecuación 11]
@@ -705,7 +705,7 @@
         p.mb-0 donde:
         p.mb-0 V: vulnerabilidad.
         p.mb-0 M: número de eventos de falla.
-        p.mb-4.mb-lg-0 D#[sub f.j]: déficit acumulado durante el evento de falla j.
+        p.mb-4.mb-lg-0 D#[sub f,j]: déficit acumulado durante el evento de falla j.
       .col-lg-5
         .bg1.p-4
           p.mb-4.mb-lg-0 También existen formulaciones que emplean la magnitud máxima del déficit como indicador de vulnerabilidad. La elección depende del criterio de evaluación adoptado para el sistema.

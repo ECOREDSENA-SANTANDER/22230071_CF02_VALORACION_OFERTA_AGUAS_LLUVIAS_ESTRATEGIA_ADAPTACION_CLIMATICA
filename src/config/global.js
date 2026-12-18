@@ -165,7 +165,7 @@ export default {
     {
       termino: 'Índice de Precipitación Estandarizado (IPE)',
       significado:
-        'indicador que permite determinar qué tan anómala es la precipitación acumulada respecto a su comportamiento histórico. Los valores negativos representan condiciones secas y los positivos condiciones húmedas.',
+        'indicador que permite determinar qué tan anómala es la precipitación acumulada respecto a su comportamiento histórico. Los valores negativos representan condiciones secas y los positivos, condiciones húmedas.',
     },
     {
       termino: 'Modelo SRY',

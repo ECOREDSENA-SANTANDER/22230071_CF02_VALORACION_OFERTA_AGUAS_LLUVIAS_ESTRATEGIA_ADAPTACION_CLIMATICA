@@ -89,7 +89,7 @@
           .row.justify-content-between.align-items-center
             .col.mb-3.mb-sm-0.mx-lg-4
               h4.mb-3 Curvas SRY
-              p.mb-0 Para ampliar la información consulte la siguiente infografía descargable en formato PDF. 
+              p.mb-0 Para ampliar la información, consulte la siguiente infografía descargable en formato PDF. 
             .col-sm-auto.pe-lg-4
               a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_01_Curvas_SRY.pdf')" target="_blank")
                 span Descargar 
@@ -370,7 +370,7 @@
           .row.justify-content-between.align-items-center
             .col.mb-3.mb-sm-0.mx-lg-4
               h4.mb-3 Descargar herramienta de cálculo
-              p.mb-0 Para ampliar la información consulte la siguiente documento.  
+              p.mb-0 Para ampliar la información consulte el siguiente documento.  
             .col-sm-auto.pe-lg-4
               a.boton.color-acento-botones(:href="obtenerLink('/downloads/Anexo_04_Herramienta_de_calculo_para_almacenamiento_y_curvas_SRY.xlsx')" target="_blank")
                 span Descargar 
